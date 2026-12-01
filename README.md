@@ -21,6 +21,27 @@
 
 ---
 
+## Run the prototype
+
+The initial playable prototype is a dependency-free browser game.
+
+```bash
+python3 -m http.server 8080
+```
+
+Open `http://localhost:8080`, move with WASD or arrow keys, and press `E` near a station.
+
+The complete sample loop is:
+
+1. Accept the aluminum bracket order at the job board.
+2. Buy pre-cut stock at the stock rack.
+3. Machine one bracket at a time at the CNC.
+4. Deburr each bracket.
+5. Inspect all three brackets.
+6. Ship the order for $180.
+
+The job board also offers a bandsaw purchase; with the bandsaw owned, the stock rack can provide raw bars and the bandsaw can cut them into blanks.
+
 ## 1. Game concept
 
 Factory Engineer is a manufacturing game in which the player is both the **business owner** and the **shop-floor operator**.

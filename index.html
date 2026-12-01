@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Factory Engineer</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="game-shell">
+      <header>
+        <div>
+          <p class="eyebrow">Factory Engineer</p>
+          <h1>Shop Floor</h1>
+        </div>
+        <div class="cash">$<span id="cash">250</span></div>
+      </header>
+
+      <section class="game-layout">
+        <canvas id="game" width="960" height="540" aria-label="Top-down factory game"></canvas>
+        <aside>
+          <section class="panel">
+            <h2>Current Order</h2>
+            <div id="order-content"></div>
+          </section>
+          <section class="panel">
+            <h2>Inventory</h2>
+            <dl id="inventory"></dl>
+          </section>
+          <section class="panel help">
+            <h2>Controls</h2>
+            <p><kbd>WASD</kbd> or <kbd>Arrows</kbd> Move</p>
+            <p><kbd>E</kbd> Interact</p>
+          </section>
+        </aside>
+      </section>
+
+      <div id="prompt" class="prompt" hidden></div>
+
+      <div id="modal-backdrop" class="modal-backdrop" hidden>
+        <section class="modal" role="dialog" aria-modal="true">
+          <div class="modal-header">
+            <h2 id="modal-title">Machine</h2>
+            <button id="modal-close" aria-label="Close">×</button>
+          </div>
+          <div id="modal-content"></div>
+        </section>
+      </div>
+
+      <div id="toast" class="toast" hidden></div>
+    </main>
+
+    <script src="game.js"></script>
+  </body>
+</html>
